@@ -1,5 +1,3 @@
-# SupaQuiz Wiki
-
 ## Overview
 
 **SupaQuiz** is a lightweight, self-hostable open-source quiz platform designed for creating, publishing, and taking quizzes locally with no accounts, no cloud dependencies, and no subscription barriers. Built with modern web technologies, it provides a complete quiz ecosystem for both quiz creators and participants.
