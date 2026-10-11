@@ -36,7 +36,7 @@ A quiz can hold up to **250 groups** (half the 500-question pool cap).
 - Each group contributes `pick` random questions — or all of them when the
   pick count is unset or not smaller than the group size.
 - The global **Questions per Attempt** cap (see
-  [Random Question Subset](RandomQuestionSubset.md)) applies **after**
+  [Random Question Subset](Random-Question-Subset)) applies **after**
   per-group sampling, capping the combined pool.
 - The served questions keep their pool order unless **Shuffle Questions**
   is enabled, which additionally randomizes the order.
